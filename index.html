@@ -1,0 +1,29 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Scan 3D Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>📸 Smart Scan 3D Pro</h1>
+  <p>Upload → Depth Layers → Interactive 3D</p>
+</header>
+
+<section class="controls">
+  <input type="file" id="upload" accept="image/*">
+  <label>Depth Strength <input type="range" id="depth" min="5" max="40" value="20"></label>
+  <label>Shine <input type="range" id="shine" min="0" max="100" value="40"></label>
+  <button onclick="resetView()">Reset</button>
+</section>
+
+<div class="scene" id="scene">
+  <div class="stack" id="stack">
+    <!-- layers injected by JS -->
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

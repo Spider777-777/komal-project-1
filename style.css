@@ -1,0 +1,11 @@
+:root{--depth:20px;--shine:40}
+body{margin:0;font-family:Arial;background:linear-gradient(135deg,#0f172a,#1f2937);color:#fff;text-align:center}
+header{padding:18px;background:rgba(0,0,0,.5);backdrop-filter:blur(8px)}
+.controls{display:flex;gap:16px;justify-content:center;align-items:center;flex-wrap:wrap;padding:12px}
+.controls input[type=range]{vertical-align:middle}
+.scene{width:360px;height:360px;margin:20px auto;perspective:1100px}
+.stack{width:100%;height:100%;position:relative;transform-style:preserve-3d;border-radius:18px;overflow:visible}
+.layer{position:absolute;inset:0;border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5);will-change:transform,filter}
+.layer img{width:100%;height:100%;object-fit:cover;display:block}
+.gloss{position:absolute;inset:0;border-radius:18px;pointer-events:none;background:radial-gradient(circle at 30% 30%, rgba(255,255,255,.35), rgba(255,255,255,0) 40%)}
+.hud{font-size:12px;opacity:.8}
